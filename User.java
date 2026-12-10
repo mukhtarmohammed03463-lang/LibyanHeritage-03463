@@ -37,18 +37,38 @@ public abstract class User {
         return fullName + " - " + getRole();
     }
 
+    /**
+     * Returns the unique identifier of the user.
+     *
+     * @return user ID
+     */
     public String getUserId() {
         return userId;
     }
 
+    /**
+     * Updates the unique identifier of the user.
+     *
+     * @param userId new user ID
+     */
     public void setUserId(String userId) {
         this.userId = userId;
     }
 
+    /**
+     * Returns the full name of the user.
+     *
+     * @return user full name
+     */
     public String getFullName() {
         return fullName;
     }
 
+    /**
+     * Updates the full name of the user.
+     *
+     * @param fullName new full name
+     */
     public void setFullName(String fullName) {
         this.fullName = fullName;
     }

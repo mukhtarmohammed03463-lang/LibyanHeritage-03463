@@ -41,50 +41,105 @@ public class HeritageSite {
         currentVisitorsCount++;
     }
 
+    /**
+     * Returns the unique site code.
+     *
+     * @return site identifier
+     */
     public String getSiteId() {
         return siteId;
     }
 
+    /**
+     * Updates the unique site code.
+     *
+     * @param siteId new site identifier
+     */
     public void setSiteId(String siteId) {
         this.siteId = siteId;
     }
 
+    /**
+     * Returns the official name of the heritage site.
+     *
+     * @return site name
+     */
     public String getName() {
         return name;
     }
 
+    /**
+     * Updates the official name of the heritage site.
+     *
+     * @param name new site name
+     */
     public void setName(String name) {
         this.name = name;
     }
 
+    /**
+     * Returns the geographic location or city of the site.
+     *
+     * @return site location
+     */
     public String getLocation() {
         return location;
     }
 
+    /**
+     * Updates the geographic location or city of the site.
+     *
+     * @param location new site location
+     */
     public void setLocation(String location) {
         this.location = location;
     }
 
+    /**
+     * Returns the maximum daily visitor capacity of the site.
+     *
+     * @return daily capacity limit
+     */
     public int getDailyCapacity() {
         return dailyCapacity;
     }
 
+    /**
+     * Updates the maximum daily visitor capacity if the provided value is positive.
+     *
+     * @param dailyCapacity new positive daily capacity limit
+     */
     public void setDailyCapacity(int dailyCapacity) {
         if (dailyCapacity > 0) {
             this.dailyCapacity = dailyCapacity;
         }
     }
 
+    /**
+     * Returns today's recorded visitor count for this site.
+     *
+     * @return today's visitor count
+     */
     public int getCurrentVisitorsCount() {
         return currentVisitorsCount;
     }
 
+    /**
+     * Updates today's recorded visitor count if the provided value is non-negative.
+     *
+     * @param currentVisitorsCount non-negative visitor count
+     */
     public void setCurrentVisitorsCount(int currentVisitorsCount) {
         if (currentVisitorsCount >= 0) {
             this.currentVisitorsCount = currentVisitorsCount;
         }
     }
 
+    /**
+     * Returns a display-friendly representation of the heritage site.
+     *
+     * @return formatted string containing site code, name, and location
+     */
     @Override
     public String toString() {
         return siteId + " - " + name + " (" + location + ")";

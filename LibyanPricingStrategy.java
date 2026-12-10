@@ -37,16 +37,25 @@ public class LibyanPricingStrategy implements PricingStrategy {
         this.nationalId = nationalId;
     }
 
+    /**
+     * {@inheritDoc}
+     */
     @Override
     public double calculateFee() {
         return LOCAL_FEE;
     }
 
+    /**
+     * {@inheritDoc}
+     */
     @Override
     public String getCategoryName() {
         return "مواطن ليبي (سعر مدعوم)";
     }
 
+    /**
+     * {@inheritDoc}
+     */
     @Override
     public String getIdentityNumber() {
         return nationalId;

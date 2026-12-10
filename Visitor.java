@@ -34,14 +34,27 @@ public class Visitor extends User {
         return new Ticket(site, date, this.pricingStrategy);
     }
 
+    /**
+     * Returns the pricing strategy assigned to this visitor.
+     *
+     * @return active PricingStrategy instance
+     */
     public PricingStrategy getPricingStrategy() {
         return pricingStrategy;
     }
 
+    /**
+     * Updates the pricing strategy for this visitor.
+     *
+     * @param pricingStrategy new PricingStrategy instance
+     */
     public void setPricingStrategy(PricingStrategy pricingStrategy) {
         this.pricingStrategy = pricingStrategy;
     }
 
+    /**
+     * {@inheritDoc}
+     */
     @Override
     public String getRole() {
         return "زائر (" + pricingStrategy.getCategoryName() + ")";

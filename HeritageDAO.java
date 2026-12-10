@@ -19,6 +19,12 @@ import java.util.List;
 public class HeritageDAO {
 
     /**
+     * Creates a new HeritageDAO instance for database operations.
+     */
+    public HeritageDAO() {
+    }
+
+    /**
      * Fetches all heritage sites along with today's actual visitor count
      * calculated dynamically from USED tickets for the current date.
      *
@@ -222,7 +228,7 @@ public class HeritageDAO {
                          + "الموقع: " + siteName + "\n"
                          + "زوار اليوم في الموقع: " + (todayCount + 1) + " / " + capacity;
                 }
-            } catch (Exception ex) {
+            } catch (InvalidTicketException | CapacityExceededException | SQLException | RuntimeException ex) {
                 conn.rollback();
                 throw ex;
             }

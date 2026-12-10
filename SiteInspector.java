@@ -35,14 +35,27 @@ public class SiteInspector extends User {
         return new MaintenanceReport(reportId, site, getFullName(), issue, level);
     }
 
+    /**
+     * Returns the department or authority to which the inspector belongs.
+     *
+     * @return department name
+     */
     public String getDepartment() {
         return department;
     }
 
+    /**
+     * Updates the inspector's department or authority name.
+     *
+     * @param department new department name
+     */
     public void setDepartment(String department) {
         this.department = department;
     }
 
+    /**
+     * {@inheritDoc}
+     */
     @Override
     public String getRole() {
         return "مفتش آثار (" + department + ")";

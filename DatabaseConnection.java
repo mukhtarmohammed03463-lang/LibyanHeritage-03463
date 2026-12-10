@@ -22,6 +22,12 @@ public class DatabaseConnection {
     }
 
     /**
+     * Prevents instantiation of this utility class.
+     */
+    private DatabaseConnection() {
+    }
+
+    /**
      * Allows TLS 1.0/1.1 negotiation when connecting to older local SQL Server Express instances.
      */
     private static void enableLegacyTlsIfNeeded() {

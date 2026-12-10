@@ -37,16 +37,25 @@ public class ForeignPricingStrategy implements PricingStrategy {
         this.passportNumber = passportNumber;
     }
 
+    /**
+     * {@inheritDoc}
+     */
     @Override
     public double calculateFee() {
         return FOREIGN_FEE;
     }
 
+    /**
+     * {@inheritDoc}
+     */
     @Override
     public String getCategoryName() {
         return "سائح أجنبي (سعر قياسي)";
     }
 
+    /**
+     * {@inheritDoc}
+     */
     @Override
     public String getIdentityNumber() {
         return passportNumber;

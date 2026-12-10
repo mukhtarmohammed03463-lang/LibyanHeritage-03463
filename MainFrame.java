@@ -286,7 +286,7 @@ public class MainFrame extends JFrame {
         form.add(addSiteBtn, gbc);
 
         sitesTableModel = new DefaultTableModel(
-                new String[]{"رمز الموقع", "اسم المعلم الأثري", "الموقع الجغرافي", "الزوار الحاليون", "السعة اليومية القصوى"}, 0
+                new String[]{"رمز الموقع", "اسم المعلم الأثري", "الموقع الجغرافي", "زوار اليوم", "السعة اليومية القصوى"}, 0
         ) {
             @Override
             public boolean isCellEditable(int row, int column) {

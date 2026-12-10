@@ -29,7 +29,7 @@ public class GateStaff extends User {
      * @param dao      database access object
      * @param ticketId ticket ID or QR reference to verify
      * @return confirmation message on successful entry
-     * @throws InvalidTicketException    if the ticket is invalid, used, or cancelled
+     * @throws InvalidTicketException    if the ticket is invalid, used, cancelled, or not for today
      * @throws CapacityExceededException if the site is full for the day
      * @throws SQLException              if a database error occurs
      */
@@ -38,14 +38,27 @@ public class GateStaff extends User {
         return dao.verifyAndUseTicket(ticketId);
     }
 
+    /**
+     * Returns the assigned gate identifier or label.
+     *
+     * @return gate ID string
+     */
     public String getGateId() {
         return gateId;
     }
 
+    /**
+     * Updates the assigned gate identifier or label.
+     *
+     * @param gateId new gate ID string
+     */
     public void setGateId(String gateId) {
         this.gateId = gateId;
     }
 
+    /**
+     * {@inheritDoc}
+     */
     @Override
     public String getRole() {
         return "حارس بوابة (" + gateId + ")";

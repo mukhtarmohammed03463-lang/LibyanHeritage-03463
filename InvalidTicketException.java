@@ -1,7 +1,7 @@
 package com.mycompany.libyanheritageproject;
 
 /**
- * Exception raised when a ticket is not found, cancelled, or already scanned.
+ * Exception raised when a ticket is not found, cancelled, expired, or already scanned.
  *
  * @author Student 03463
  */
